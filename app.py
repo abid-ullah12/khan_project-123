@@ -11,9 +11,10 @@ from groq import APIConnectionError, APIError, Groq, RateLimitError
 load_dotenv()
 
 APP_TITLE = "🧠 AI Quiz Agent"
+
 MODELS: dict[str, str] = {
-    "Llama 3.3 70B (best quality)": "llama-3.3-70b-versatile",
-    "Llama 3.1 8B (fastest)": "llama-3.1-8b-instant",
+    "GPT OSS 120B (Best Quality)": "openai/gpt-oss-120b",
+    "GPT OSS 20B (Fastest)": "openai/gpt-oss-20b",
 }
 DIFFICULTIES = ["Easy", "Medium", "Hard"]
 OPTION_LABELS = ["A", "B", "C", "D"]
